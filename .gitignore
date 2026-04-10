@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# IDE / editor
+.vscode/
+.idea/
+.claude/
+.cursor/
+.cursorrules
+.windsurfrules
+.mcp.json
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+
+# Application specific
+voice_record.wav
+echo_assist.log
+*.log
+
+# Audio files
+*.wav
+
+# OS
+.DS_Store
+Thumbs.db
